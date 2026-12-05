@@ -33,7 +33,7 @@ const block = blockName && attributes.ok
   : null;
 // GQ Design's palette, as on every page: the blocks' colors read it.
 const design = await content().designPresets();
-const presets = design ? presetRootStyle(design.spacingSizes, design.colors) : "";
+const presets = design ? presetRootStyle(design) : "";
 ---
 
 <html lang="pt">

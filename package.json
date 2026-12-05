@@ -73,10 +73,13 @@
     "sigillo:list:staging": "gq sigillo secrets staging",
     "release:package": "gq sigillo run staging -- gq release package",
     "plan:frontend:raw": "pnpm --dir infra run plan:frontend",
-    "ploi:fonts": "gq sigillo run staging -- gq ploi fonts"
+    "ploi:fonts": "gq sigillo run staging -- gq ploi fonts",
+    "db:restore-test": "gq sigillo run staging -- gq db restore-test",
+    "cf:backups": "gq sigillo run operations -- gq cloudflare backups",
+    "ploi:backups": "gq sigillo run staging -- gq ploi backups"
   },
   "devDependencies": {
-    "@getquick/site": "0.44.0",
+    "@getquick/site": "0.46.0",
     "sigillo": "0.13.0",
     "vite": "catalog:",
     "vite-plus": "catalog:"

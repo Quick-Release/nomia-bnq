@@ -70,7 +70,7 @@
     "domain": "nomia-media.bnq.pt"
   },
   "backups": {
-    "bucket": "nomia-bnq-releases",
+    "bucket": "nomia-bnq-db-backups",
     "prefix": "db/"
   },
   "local": {

@@ -1,5 +1,5 @@
 {
-  "gq": "0.44.0",
+  "gq": "0.46.0",
   "schemaVersion": 1,
   "files": {
     ".claude/skills": "sha256:e1ff59d80751d8af17631debcc3bc30ecdbec0b20dccded0bffb745fe5cea79c",
@@ -7,15 +7,16 @@
     ".nvmrc": "sha256:73fb1b615e2043a933be1c0895cde4358036acc28d785692509b822aa53c761f",
     ".vite-hooks/pre-commit": "sha256:99b1591232d839e6c384cf368dee093b45899872a4adcc318efb0865c31d9973",
     ".vite-hooks/pre-push": "sha256:0b7c92de7a5c6ec6f3b15d2cd1eeffd28b5e2d7cf1d3ecd06efab1b93ae8f15d",
-    "apps/cms/patches/wpgraphql-blocks/2.2.0-quiet-unsafe-access.patch": "sha256:28511dbf2c6700b08ac402f5c78da8a71c4aa319b69584f5bfeb0847a30ad721",
-    "apps/cms/scripts/patch-dependencies.php": "sha256:80d042db7ead44126a160894c80a19df2cd2a4e56036efe76a93d1db5cc9ec25",
+    "apps/cms/patches/wpgraphql-blocks/2.2.0-quiet-unsafe-access.patch": "sha256:90609c9f4c20369011559d4381a7fe1e6e6956cc94a5097151ec5a0c6d5dda58",
+    "apps/cms/scripts/patch-dependencies.php": "sha256:c8d3d2d051dd5996527707d8cc0e56688cd5da7da7e3c07947dfb6d8283ebfef",
     "apps/frontend/src/pages/gq/consent.ts": "sha256:342805c3baafe382f0ab4a5ba0cc87a53e37386ae4232c4485e87e98c8baaefb",
     "apps/frontend/src/pages/gq/consent/[...rest].ts": "sha256:6e8dea27220fdba1759739a165df0cb624b207cafa18e29d290e6a078f1bac7c",
     "apps/frontend/src/pages/gq/events.ts": "sha256:ca927e5735003fcadf29f2311fb57289b3ca7d8f298a5255e2e1fd88219698b5",
     "apps/frontend/src/pages/gq/forms/[...rest].ts": "sha256:5336581bd6b848763287bc13fadcceb8261d89342a238e85726610fdf01c4eb3",
     "apps/frontend/src/pages/gq/refresh.ts": "sha256:ef547e51e9042aabfd3f5e66afa672f93340f0d8c56690b45a3586217f19088c",
     "apps/frontend/workers/consent-purge.ts": "sha256:28fb360dc23fb4e39669576ad1affb20e3902e2659477da95704e9ea2c044def",
-    "deploy/ploi/admin.sh": "sha256:82735521b2bc8870b0eeb835486ccff32d4fa871ea6e750c73ceb6deb60ce2a6",
+    "deploy/ploi/admin.sh": "sha256:3b57060a03ceea6f85e2ccd7f4f458ecd607cbc7e5b8d189d746c67a026a9c5f",
+    "deploy/ploi/db-backup.sh": "sha256:425b3a9803e9c29dcefbc5bde4f183bbd7209bcf7df92e4630b850236c9ff9d2",
     "deploy/ploi/polylang.sh": "sha256:bd520605bef7355495cefbefa554a7c933e0df71df6a39d50c6ae2571e285fa2",
     "docs/adr/README.md": "sha256:7ceb57ced6c1c24592e17265bbebe9e9b8cfc4cc2c527a76972308a6c41950de",
     "docs/agents/README.md": "sha256:2a192cb2025d30c6da279fa2ed9dfeee2b6738af885e42df43dc0596793b6cc0",
@@ -25,22 +26,23 @@
     "docs/plans/README.md": "sha256:d9de303575af490445fcc63d5bfca191331eed78f6a16f4bb5426ed5215b96ad",
     "docs/research/README.md": "sha256:f2f60713391572d03e30f21e43878090d02b67e4f42b20c2178ddbde22e1f999",
     "infra/ci/Dockerfile": "sha256:6f8ea1675abb2d31a0dd64a15f8e6a5b9ca68042e39472be91a545a8d1e2e101",
-    "infra/ci/cloudflare.ci.ts": "sha256:f3f31a229c5ad227ac29a01bab264ff99bf36d4489d7c49369347b34139a052b",
-    "infra/ci/env.ts": "sha256:24c7d49387df46aa48871dcd597fa17c275c41cb26972eab7f9d5a5ae3ab1624",
+    "infra/ci/cloudflare.ci.ts": "sha256:da8041eb78f13e3502bbaf070ba616b989a27fc1f4c2ab6f8cfb70196794f784",
+    "infra/ci/env.ts": "sha256:f91f196a7dfa279a931d88449db278cd65f8cecec1f61f5cea43051e350ce3ee",
     "infra/ci/github.ts": "sha256:d6a96619e43dffd4e207cdc5f787ab6807df5158d5bd034b48eb1f8e02992615",
     "infra/ci/mirror.ts": "sha256:004e4239fa2e0a547eb7285010e8044743e7fe3a0087c0d15adb915aae067939",
     "infra/ci/package.json": "sha256:9dba3c842553b9b757f391603f8bc4e883de4751d34e2c65027abfc11f779090",
     "infra/ci/release.ts": "sha256:2cc54c93772371b9972b94ff47926ba52fe3178003aaddd7ad8cd3843e129fd3",
-    "infra/ci/src/index.ts": "sha256:f27458332b26025c64e05a16350ee1dc26ad07c832cdd94ee624f6b6722abe8e",
-    "infra/ci/tsconfig.json": "sha256:784493453142b252218ea73bd96ea91ab941c6bd0b65bae15f7b4b6e50920cd5",
-    "infra/ci/wrangler.jsonc": "sha256:4c48332bd874ed2a02e692fd8ebcbe546f8d7f623aa38d465893b190b1730aff",
+    "infra/ci/security.ts": "sha256:4b1fbe3b5b76ebcfe206bf90ddb4e1330f94047d3b57dac2292f0ce366c9ec0c",
+    "infra/ci/src/index.ts": "sha256:c5575742a24335c78199d07ad608534e74aa0601699e96677b7e49430c0caea4",
+    "infra/ci/tsconfig.json": "sha256:1c988bf4c80e670d5ad920e7f38149c0aa66cde810d8e98d7c257069ad05fcba",
+    "infra/ci/wrangler.jsonc": "sha256:a53c33997d5ab305053f141da04e6ef4193e1b46e5be8e54b6feaceee09c04f6",
     "infra/consent.ts": "sha256:7102ba8bc4fe6d2a90888c343e2e8f75435a539d471d9b992c818a6a9dafd1c7",
     "infra/frontend.run.ts": "sha256:c3ca15e5c5a98eec15204f47271133e27d246b2f6604876af8b669c185cf6120",
     "infra/package.json": "sha256:eb2aa916548ae55b34bef493d32573beeb2dd8becb73dde81a8fe68fc500f583",
     "infra/scripts/deploy-frontend.mjs": "sha256:4a13c8c6929bc61b4e6dee5af22e940d373f282d11aee9ed313129e61f0ad8d7",
     "infra/tsconfig.json": "sha256:a70d936717fda5cb6a8ece96c261cd9af404077b8dbb5486616b56af39a0d78e",
-    "scripts/ci-release.mjs": "sha256:04c1fa3693b996b59ab321f5015c5319f79c89863cb3983be599005f9a734154",
-    "scripts/ci.test.mjs": "sha256:16f6e82bde91f82877f810c73adadaeb46d619ba2321cb607b6a1f5ff7cafba4",
+    "scripts/ci-release.mjs": "sha256:2db6df0c970d257ebc21977eaee19ab1189aa918aa169773621f7b2cd0ee1644",
+    "scripts/ci.test.mjs": "sha256:2fb13886e367c301440e1896751b2a14ae049702d2b5168caa9c6ebae81a09e5",
     "vite.config.ts": "sha256:bd158046aaa5bc0f25198b42dc241aaa1ad63fefa69f59ece5163f597e6d7e8e"
   },
   "sections": {
@@ -49,10 +51,12 @@
   },
   "keys": {
     "apps/cms/composer.json": {
-      "require.getquick/gq-content": "sha256:05e0d9df2d31ff9bd37fe12fe1bf304db2300cb9d0e6270c99cf840ceb9c950f"
+      "require.getquick/gq-content": "sha256:8a3972594826bdef794f539f577bd62a323443cc924818e95dc70d975cb38253",
+      "require.wp-plugin/two-factor": "sha256:d8d084fd36d8160505c1f818b531610801d26b22a02ea47332f213f68f864689",
+      "require.wp-plugin/two-factor-provider-webauthn": "sha256:a28796bc61a457da53d1c12ab2f560445cb6622026ad0659d26ef953a4472d2d"
     },
     "apps/frontend/package.json": {
-      "dependencies.@getquick/content": "sha256:05e0d9df2d31ff9bd37fe12fe1bf304db2300cb9d0e6270c99cf840ceb9c950f"
+      "dependencies.@getquick/content": "sha256:8a3972594826bdef794f539f577bd62a323443cc924818e95dc70d975cb38253"
     },
     "package.json": {
       "scripts.setup": "sha256:8502c453097e9d772f2749667d163263a92d4bad11168cc7e877d68b706ff691",
@@ -72,6 +76,7 @@
       "scripts.cms:lint": "sha256:d27bc0fc173399cd935b71fe2bba57454a9ffa5d5d0908e4b0bca38235585b1b",
       "scripts.db:sync": "sha256:36c62738ef2f25b36a32f461021801e51951c9f0fa5c3ffaf0da213c6907f9b5",
       "scripts.db:backup": "sha256:0b408a0e63a90ec571605accf6f139d04c370df6dda3af748394a7e829f7a457",
+      "scripts.db:restore-test": "sha256:e4360afcae17eebe7d1d2c6062a5913bcdf04c8ed9b82044994d2b7213aa59e5",
       "scripts.deploy:frontend": "sha256:452d35dbf9a4df12e22bebcc7ffaaa33e4a593b32cd87d7f264152ea75fa7e21",
       "scripts.deploy:frontend:raw": "sha256:f85c9f6807ddf75f659f627968c60735ad1c890f6a2de61c403170c213c2600b",
       "scripts.plan:frontend": "sha256:6e73d4f1b854f31cc816439a71c101400333e85deec59f8130a98f5f1f185ec7",
@@ -91,9 +96,11 @@
       "scripts.release:package": "sha256:4545da98411ffebaa65a91668561b2700ba01156dd7a50b09c550730d773447e",
       "scripts.cf:releases": "sha256:4b86c0256d6fc30e2ebe8adcd96d29394d1d0ad0837f397bf0976a955ae7c100",
       "scripts.cf:media": "sha256:014c40aa8ba99a386489e6a34acabe58cb8e07798e55c4ee217bb8f3fe3a711d",
+      "scripts.cf:backups": "sha256:d7357316ac61d9a8c8d1831189ba2efa9ef009d676de7ec926f3e97e75b7bbe3",
       "scripts.ploi:media": "sha256:122d09ae88ef8b4518d1cbae3c643b3740f2bd68300d997e3889082f24116e4a",
       "scripts.ploi:fonts": "sha256:887d6e385d4b72520e0ec0e68a42295ead85eb050c2dfcfbd4e63836fb144018",
       "scripts.ploi:events": "sha256:2dc5d08dad913eeb8f92c61cf0430d0eeca3f514bb86c6aa013088a4b550253a",
+      "scripts.ploi:backups": "sha256:d9e9c7115079787c0699f8da77d9adb6fdf52987d83cc52d9e05e84516441c07",
       "scripts.media:check": "sha256:8088628595f8bf6873f034f2c295599b2316292b7b5c2a81b66ce9bf661d61fd",
       "scripts.media:check:upload": "sha256:ae7b708816dcc7a03d61886fd4b69e43b343750fe8f63d0d876a68d29790117d",
       "scripts.media:check:local": "sha256:e56c341cca38656eab3e42f01b5071ba19057b99756eb14f265f8efdc80c3acd",
