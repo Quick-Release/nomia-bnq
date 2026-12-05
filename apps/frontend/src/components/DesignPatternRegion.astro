@@ -39,9 +39,9 @@ const query = await runtime.preloadDesignQueryPosts(pattern, Astro.site?.origin)
 // Chrome lives outside NomiaBlocks, so it needs its own preset scope, even
 // on pages that contain no Nomia blocks. Read the runtime's published palette.
 const design = await runtime.designPresets();
-const presets = design ? presetRootStyle(design.spacingSizes, design.colors) : "";
+const presets = design ? presetRootStyle(design) : "";
 const colorRules = design
-  ? blockPresetStyles(design.spacingSizes, design.colors, ".nomia-pattern").colorRules
+  ? blockPresetStyles(design, ".nomia-pattern").colorRules
   : "";
 
 const nomiaNames = new Set<string>();

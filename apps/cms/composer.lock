@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "80a751ab24c064302738108e3d70cf5b",
+    "content-hash": "6f8c645fc5de36ccc3bd2bb707b4feb0",
     "packages": [
         {
             "name": "aws/aws-crt-php",
@@ -417,17 +417,17 @@
         },
         {
             "name": "getquick/gq-content",
-            "version": "0.6.2",
+            "version": "0.7.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Quick-Release/gq-content.git",
-                "reference": "v0.6.2"
+                "reference": "v0.7.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://proxy.composer.getquick.io/dist/getquick/gq-content/getquick-gq-content-0.6.2-a7bab5.zip",
-                "reference": "v0.6.2",
-                "shasum": "482034590f448effd5076522bfd04fe24af2bc9d"
+                "url": "https://proxy.composer.getquick.io/dist/getquick/gq-content/getquick-gq-content-0.7.0-28d030.zip",
+                "reference": "v0.7.0",
+                "shasum": "dd8be7247ee3362f86381283e0cd7a5cc6d46601"
             },
             "require": {
                 "composer/installers": "^2.0",
@@ -438,25 +438,25 @@
                 "GPL-2.0-or-later"
             ],
             "description": "GETQUICK content publication events, delivery and diagnostics",
-            "homepage": "https://github.com/Quick-Release/gq-content/tree/v0.6.2",
+            "homepage": "https://github.com/Quick-Release/gq-content/tree/v0.7.0",
             "support": {
-                "source": "https://github.com/Quick-Release/gq-content/tree/v0.6.2",
+                "source": "https://github.com/Quick-Release/gq-content/tree/v0.7.0",
                 "issues": "https://github.com/Quick-Release/gq-content/issues"
             }
         },
         {
             "name": "getquick/gq-design",
-            "version": "0.10.4",
+            "version": "0.10.6",
             "source": {
                 "type": "git",
                 "url": "git@github.com:Quick-Release/gq-design.git",
-                "reference": "4d6fea82906858a2e63cea52a9688d3430b6cb41"
+                "reference": "74b00982e2848e0d9c94d4a40ad2721b8a786289"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://proxy.composer.getquick.io/dist/getquick/gq-design/getquick-gq-design-4d6fea82906858a2e63cea52a9688d3430b6cb41-zip-84a3c2.zip",
-                "reference": "4d6fea82906858a2e63cea52a9688d3430b6cb41",
-                "shasum": "a4638fdf1914fdb993c7c2e965e286402f91cff0"
+                "url": "https://proxy.composer.getquick.io/dist/getquick/gq-design/getquick-gq-design-74b00982e2848e0d9c94d4a40ad2721b8a786289-zip-ca98b4.zip",
+                "reference": "74b00982e2848e0d9c94d4a40ad2721b8a786289",
+                "shasum": "ccf32ffa987b1c524c964cb4f78913035e863bd7"
             },
             "require": {
                 "php": ">=8.4.1"
@@ -2423,15 +2423,15 @@
         },
         {
             "name": "wp-plugin/two-factor-provider-webauthn",
-            "version": "2.6.2",
+            "version": "2.6.4",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/two-factor-provider-webauthn/",
-                "reference": "tags/2.6.2"
+                "reference": "tags/2.6.4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/two-factor-provider-webauthn.2.6.2.zip"
+                "url": "https://downloads.wordpress.org/plugin/two-factor-provider-webauthn.2.6.4.zip"
             },
             "require": {
                 "composer/installers": "~1.0|~2.0"
@@ -2449,7 +2449,7 @@
                 "issues": "https://wordpress.org/support/plugin/two-factor-provider-webauthn",
                 "source": "https://plugins.svn.wordpress.org/two-factor-provider-webauthn"
             },
-            "time": "2026-10-15T18:46:54+00:00"
+            "time": "2026-11-26T12:22:09+00:00"
         },
         {
             "name": "wp-plugin/wp-graphql",

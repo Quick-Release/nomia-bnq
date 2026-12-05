@@ -34,9 +34,9 @@ const { design, featuredImage = null, language, forms = null } = Astro.props;
 // Third-party embeds in the blocks' saved HTML become consent placeholders
 // (CONSENT-1 CN-R13): the runtime gates bodies, not the Site's extension.
 const nomia = gatedNomiaContent(Astro.props.nomia, language.lang);
-const { colorRules } = blockPresetStyles(design.spacingSizes, design.colors, ".nomia-blocks");
+const { colorRules } = blockPresetStyles(design, ".nomia-blocks");
 // Nomia's tokens read GQ Design's palette from WordPress's preset variables.
-const presets = presetRootStyle(design.spacingSizes, design.colors);
+const presets = presetRootStyle(design);
 // The page's own surface ("Fundo da página"); the text contrast follows it.
 const background = normalizeSectionBackground(nomia.pageBackgroundColor);
 const surface = background

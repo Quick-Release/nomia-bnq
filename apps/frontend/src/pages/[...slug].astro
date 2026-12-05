@@ -68,7 +68,7 @@ if (news) {
   }
 }
 const gallery = entry?.extension && "kind" in entry.extension && entry.extension.kind === "gallery" ? entry.extension : null;
-const { vars, colorRules } = blockPresetStyles(entry?.spacingSizes ?? [], entry?.colors ?? []);
+const { vars, colorRules } = blockPresetStyles(entry);
 // An Oportunidade in a category with its own page (Formação) is shown under
 // that page's hero, with its own title. The hero is read
 // from the store, so it follows the page as editors change it: a hero without
