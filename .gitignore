@@ -42,3 +42,16 @@ __pycache__/
 
 # Machine-local agent notes (see AGENTS.md)
 AGENTS.local.md
+
+# Agent skills are user-level installs in ~/.agents/skills.
+**/.agents/skills
+**/.claude/skills
+**/.codex/skills
+**/.pi/skills
+**/.github/skills
+**/.opencode/skills
+**/.zcode/skills
+/agent/skills
+skills-lock.json
+.skill-lock.json
+**/.agents/skills.json

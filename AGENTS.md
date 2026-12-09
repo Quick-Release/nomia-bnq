@@ -151,3 +151,10 @@ It holds machine-local notes that must not be published, such as where
 credentials are stored. It is git-ignored: never commit it or copy its
 contents into tracked files, issues or PRs. Worktrees don't get a copy: read
 it from the main checkout, the first path `git worktree list` prints.
+
+## Global skill installation
+
+Agent skills are installed globally in `~/.agents/skills/`. Edit and update
+skills there; user-level harness links share the files across projects.
+This user-level location takes precedence over skill installation paths in older
+generated blueprint instructions. Repository-specific settings stay in `docs/agents/`.
