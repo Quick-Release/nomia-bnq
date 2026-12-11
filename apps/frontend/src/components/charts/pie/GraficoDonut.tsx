@@ -7,6 +7,7 @@ import {
   ChartTooltipContent,
   type ChartConfig,
 } from "../../ui/chart";
+import { keyFor } from "../../../lib/pie-chart";
 import { GRAFICO_DONUT_COMPONENT_ID, GRAFICO_DONUT_COMPONENT_VERSION } from "./GraficoDonutMeta";
 import type { PieChartDonutSlice } from "./PieChartDonutChart";
 
@@ -25,16 +26,6 @@ const FALLBACK_FILLS = [
   "var(--main-teal-400)",
   "var(--main-ciano-400)",
 ];
-
-function keyFor(value: string, index: number) {
-  const slug = value
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-|-$/g, "");
-  return slug || `slice-${index + 1}`;
-}
 
 export default function GraficoDonut({ slices }: { slices?: PieChartDonutSlice[] }) {
   const [hovered, setHovered] = React.useState<number | null>(null);

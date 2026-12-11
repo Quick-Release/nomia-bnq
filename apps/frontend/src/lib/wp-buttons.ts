@@ -1,14 +1,15 @@
 /**
- * `core/buttons` and `core/button` as Astro renders them.
+- `core/buttons` and `core/button` as Astro renders them.
  *
- * Gutenberg offers a curated set of button controls (theme.json): palette text
- * and background colours, preset font sizes, the Fill/Outline styles, the
- * 25/50/75/100% width presets, and the group's justification and orientation.
- * Each is read from the block's attributes and resolved through the same theme
- * presets the editor uses, so the page shows what the editor showed. Nothing
- * else in the saved markup is trusted as style: the link, its target and rel,
- * and the label are all this renderer takes from the HTML.
+- Gutenberg offers a curated set of button controls (theme.json): palette text
+- and background colours, preset font sizes, the Fill/Outline styles, the
+- 25/50/75/100% width presets, and the group's justification and orientation.
+- Each is read from the block's attributes and resolved through the same theme
+- presets the editor uses, so the page shows what the editor showed. Nothing
+- else in the saved markup is trusted as style: the link, its target and rel,
+- and the label are all this renderer takes from the HTML.
  */
+import { record } from "./guards.ts";
 import { safeHref } from "./safe-href.ts";
 import { wpThemeColor, wpThemeFontSize } from "./wp-theme-presets.ts";
 
@@ -22,12 +23,6 @@ export type WpButtonsLayout = {
 
 const JUSTIFY_VALUES: readonly WpButtonsJustify[] = ["left", "center", "right", "space-between"];
 
-function record(value: unknown): Record<string, unknown> {
-  return value && typeof value === "object" && !Array.isArray(value)
-    ? (value as Record<string, unknown>)
-    : {};
-}
-
 export function readWpButtonsLayout(attrs: unknown): WpButtonsLayout {
   const layout = record(record(attrs).layout);
   const justify = JUSTIFY_VALUES.find((value) => value === layout.justifyContent) ?? "left";
@@ -38,9 +33,9 @@ export function readWpButtonsLayout(attrs: unknown): WpButtonsLayout {
 }
 
 /**
- * Literal class strings, because Tailwind only ships classes it can see. A
- * vertical group stacks its buttons and aligns them along the cross axis;
- * "space-between" has no vertical meaning, so it falls back to the left.
+- Literal class strings, because Tailwind only ships classes it can see. A
+- vertical group stacks its buttons and aligns them along the cross axis;
+- "space-between" has no vertical meaning, so it falls back to the left.
  */
 const HORIZONTAL_CLASSES: Record<WpButtonsJustify, string> = {
   left: "flex flex-wrap items-center justify-start gap-3",
@@ -67,9 +62,9 @@ export type WpButtonWidth = 25 | 50 | 75 | 100;
 const WIDTH_PRESETS: readonly WpButtonWidth[] = [25, 50, 75, 100];
 
 /**
- * The width presets are stored either as a preset reference
- * (`var:preset|dimension|50`) or as the preset's value (`50%`). Any other
- * width is not one the editor offers, so the button keeps its natural width.
+- The width presets are stored either as a preset reference
+- (`var:preset|dimension|50`) or as the preset's value (`50%`). Any other
+- width is not one the editor offers, so the button keeps its natural width.
  */
 export function readWpButtonWidth(attrs: unknown): WpButtonWidth | undefined {
   const width = record(record(record(attrs).style).dimensions).width;
@@ -80,9 +75,9 @@ export function readWpButtonWidth(attrs: unknown): WpButtonWidth | undefined {
 }
 
 /**
- * The group's 0.75rem gap (`gap-3`, and `styles.blocks.core/buttons` in
- * theme.json) is shared between buttons on one row, as core does, so four 25%
- * buttons still fit a single line.
+- The group's 0.75rem gap (`gap-3`, and `styles.blocks.core/buttons` in
+- theme.json) is shared between buttons on one row, as core does, so four 25%
+- buttons still fit a single line.
  */
 export function wpButtonWidthStyle(width: WpButtonWidth | undefined): string | undefined {
   if (!width) return undefined;

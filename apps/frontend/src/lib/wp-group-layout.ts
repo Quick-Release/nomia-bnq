@@ -5,11 +5,7 @@
  * group's opening tag, and `wp-core-blocks.css` gives them their layout.
  */
 
-function record(value: unknown): Record<string, unknown> {
-  return value && typeof value === "object" && !Array.isArray(value)
-    ? (value as Record<string, unknown>)
-    : {};
-}
+import { record } from "./guards.ts";
 
 const JUSTIFICATIONS = new Set(["center", "right", "space-between"]);
 

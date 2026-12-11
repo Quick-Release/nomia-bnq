@@ -1,4 +1,5 @@
 import { parse } from "@wordpress/block-serialization-default-parser";
+import { record } from "./guards.ts";
 
 export type WpParsedBlock = ReturnType<typeof parse>[number];
 
@@ -46,7 +47,7 @@ export function parseRenderedGetquickBlocks(raw: string | null | undefined): WpP
       const attrs = JSON.parse(attrsJson.trim());
       blocks.push({
         blockName: `getquick/${catalogId}`,
-        attrs: attrs && typeof attrs === "object" && !Array.isArray(attrs) ? attrs : {},
+        attrs: record(attrs),
         innerBlocks: [],
         innerHTML: "",
         innerContent: [],
@@ -144,19 +145,23 @@ export function splitWpContainerInnerContent(block: WpParsedBlock, tagName: stri
   const openingIndex = pieces.findIndex(
     (piece) => piece.type === "html" && openingPattern.test(piece.html),
   );
-  const closingIndex = pieces.findLastIndex(
-    (piece, index) =>
-      index >= (openingIndex === -1 ? 0 : openingIndex) &&
-      piece.type === "html" &&
-      closingPattern.test(piece.html),
-  );
+  const minClosingIndex = openingIndex === -1 ? 0 : openingIndex;
+  let closingIndex = -1;
+  for (let index = pieces.length - 1; index >= minClosingIndex; index--) {
+    const piece = pieces[index];
+    if (piece?.type === "html" && closingPattern.test(piece.html)) {
+      closingIndex = index;
+      break;
+    }
+  }
   const openingTag =
     openingIndex !== -1 && pieces[openingIndex].type === "html"
       ? findContainerTag(pieces[openingIndex].html, openingPattern)?.[0]
       : undefined;
+  const closingPiece = closingIndex !== -1 ? pieces[closingIndex] : undefined;
   const closingTag =
-    closingIndex !== -1 && pieces[closingIndex].type === "html"
-      ? findContainerTag(pieces[closingIndex].html, closingPattern, true)?.[0]
+    closingPiece?.type === "html"
+      ? findContainerTag(closingPiece.html, closingPattern, true)?.[0]
       : undefined;
   const wrapped = openingTag !== undefined && closingTag !== undefined;
 

@@ -1,0 +1,9 @@
+export function keyFor(value: string, index: number): string {
+  const slug = value
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  return slug || `slice-${index + 1}`;
+}

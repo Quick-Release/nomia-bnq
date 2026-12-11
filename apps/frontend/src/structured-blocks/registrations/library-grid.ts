@@ -4,6 +4,7 @@ import {
   numberAttribute,
   stringAttribute,
 } from "../define.ts";
+import { textOr, wpText as text } from "../../components/wp-blocks/normalizers.ts";
 
 export const LIBRARY_GRID_CARD_FIELDS = {
   title: stringAttribute(),
@@ -27,18 +28,6 @@ export type LibraryGridCard = {
   href: string;
   tagKind: "bioeconomia" | "economia";
 };
-
-function text(value: unknown): string {
-  return typeof value === "string" ? value.trim() : "";
-}
-
-function textOr(...values: unknown[]): string {
-  for (const value of values) {
-    const next = text(value);
-    if (next) return next;
-  }
-  return "";
-}
 
 export function normalizeLibraryGridCard(raw: unknown): LibraryGridCard | null {
   if (!raw || typeof raw !== "object" || Array.isArray(raw)) return null;
