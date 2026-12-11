@@ -193,8 +193,8 @@ importers:
   .:
     devDependencies:
       '@getquick/site':
-        specifier: 0.44.0
-        version: 0.44.0
+        specifier: 0.46.0
+        version: 0.46.0
       sigillo:
         specifier: 0.13.0
         version: 0.13.0
@@ -211,8 +211,8 @@ importers:
         specifier: ^6.0.6
         version: 6.0.6(@types/node@24.19.2)(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(esbuild@0.28.2)(jiti@2.7.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(sass@1.105.1)(supports-color@10.2.2)(terser@5.51.2)(typescript@6.0.3)(yaml@2.9.1)
       '@getquick/content':
-        specifier: 0.6.2
-        version: 0.6.2
+        specifier: 0.7.0
+        version: 0.7.0
       '@wordpress/block-serialization-default-parser':
         specifier: ^5.57.0
         version: 5.57.0
@@ -1282,12 +1282,12 @@ packages:
       '@noble/hashes':
         optional: true
 
-  '@getquick/content@0.6.2':
-    resolution: {integrity: sha512-heaImDT6lcM4DihQGDeHKyVcRVDXsXl6/FDT4QIWAWUaqkKuIJieEaVF7ifmmmTo+eY0ff3JT+WZ1JlL6T0x/g==}
+  '@getquick/content@0.7.0':
+    resolution: {integrity: sha512-0USh/ft1kB2uHvYgDctmiCDZaDimygiIV1gaQrnh3AMCGUaOuBqFju+XbUELT8rvUGm4baRt5LbuzMGYI3BFsw==}
     engines: {node: '>=22'}
 
-  '@getquick/site@0.44.0':
-    resolution: {integrity: sha512-JvUIumejH/XdHi5YfghjIphFbwoMAvZt6qIFj3Iq/xt2/SZw9MrrcIz81N2Y2Iq6Soma8paaa2u0tKHPEaU90w==}
+  '@getquick/site@0.46.0':
+    resolution: {integrity: sha512-qoJuYA1qDrBHKvNpUbTLDDR+o7qZLI5ECYDJhIDg9oeeB2jeddGsSE9OCLufYAFjgrjX3TnkwJ+PB2MEbloxqw==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -4997,9 +4997,11 @@ packages:
 
   yuku-codegen@0.5.48:
     resolution: {integrity: sha512-p7HxD5Xl4jzDzqMrGePAOeSHmRY4g58h4HuGq15weQFPxuPWd/W6e7nqp/+Lea6JfpOdBwJOAyXFqIZ/J9Zfnw==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.5.48:
     resolution: {integrity: sha512-OWBfhrpgK9+/4+IXG9oT8Bao4AhViQA7vdyNNH7EUg8dQYgwa70XtIBWTpCEme1P1ECyoDNYkn0wT63f8XRcVA==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
@@ -5913,14 +5915,14 @@ snapshots:
 
   '@exodus/bytes@1.16.0': {}
 
-  '@getquick/content@0.6.2':
+  '@getquick/content@0.7.0':
     dependencies:
       zod: 3.25.76
 
-  '@getquick/site@0.44.0':
+  '@getquick/site@0.46.0':
     dependencies:
       '@clack/prompts': 1.8.1
-      '@getquick/content': 0.6.2
+      '@getquick/content': 0.7.0
       aws4fetch: 1.0.20
       yaml: 2.9.1
       zod: 4.6.7
